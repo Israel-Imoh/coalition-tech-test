@@ -1,0 +1,99 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-white);
+  border-radius: 70px;
+  padding: 12px 32px;
+  margin: 18px 18px 0;
+}
+
+.navbar-logo svg {
+  display: block;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.navbar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-dark);
+  transition: all 0.2s ease;
+}
+
+.navbar-item:hover {
+  background: var(--color-gray-200);
+}
+
+.navbar-item--active {
+  background: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.navbar-item--active:hover {
+  background: var(--color-primary-dark);
+}
+
+.material-icon {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-profile-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navbar-profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-profile-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.navbar-profile-role {
+  font-size: 12px;
+  color: var(--color-gray-600);
+}
+
+.navbar-profile-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--color-gray-300);
+  margin: 0 4px;
+}
+
+.navbar-icon-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.navbar-icon-btn:hover {
+  background: var(--color-gray-200);
+}

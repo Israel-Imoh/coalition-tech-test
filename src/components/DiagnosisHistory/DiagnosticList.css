@@ -1,0 +1,58 @@
+.diagnostic-list-section {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.diagnostic-list-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 16px;
+}
+
+.diagnostic-table-wrapper {
+  overflow-x: auto;
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagnostic-table th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-dark);
+  padding: 12px 16px;
+  background: var(--color-gray-200);
+  border-bottom: 1px solid var(--color-gray-300);
+}
+
+.diagnostic-table th:first-child {
+  border-radius: 24px 0 0 24px;
+}
+
+.diagnostic-table th:last-child {
+  border-radius: 0 24px 24px 0;
+}
+
+.diagnostic-table td {
+  padding: 14px 16px;
+  font-size: 13px;
+  color: var(--color-dark);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.diagnostic-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.diagnostic-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.diagnostic-table tbody tr:hover {
+  background: var(--color-gray-200);
+}

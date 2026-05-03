@@ -1,0 +1,133 @@
+:root {
+  /* Primary Colors */
+  --color-primary: #01F0D0;
+  --color-primary-dark: #00c4aa;
+  --color-primary-bg: #d8fcf7;
+
+  /* Dark Colors */
+  --color-dark: #072635;
+  --color-dark-secondary: #0c3d5d;
+  --color-dark-accent: #084c77;
+
+  /* Blue Colors */
+  --color-blue-1: #055a92;
+  --color-blue-2: #006aac;
+  --color-blue-3: #007bc7;
+
+  /* Neutral Colors */
+  --color-gray-100: #f6f7f8;
+  --color-gray-200: #f6f6f6;
+  --color-gray-300: #ededed;
+  --color-gray-400: #cbc8d4;
+  --color-gray-500: #878787;
+  --color-gray-600: #707070;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  /* Accent */
+  --color-purple: #705aaa;
+  --color-green: #0bd984;
+  --color-orange: #ff6200;
+  --color-red: #e66fd2;
+
+  /* Chart */
+  --color-systolic: #c26eb4;
+  --color-diastolic: #7e6cab;
+
+  /* Status colors */
+  --color-respiratory-bg: #e0f3fa;
+  --color-temperature-bg: #ffe6e9;
+  --color-heartrate-bg: #ffe6f1;
+
+  /* Font */
+  --font-family: 'Manrope', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-gray-100);
+  color: var(--color-dark);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-family);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input, select, textarea {
+  font-family: var(--font-family);
+  border: none;
+  outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-400);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-500);
+}

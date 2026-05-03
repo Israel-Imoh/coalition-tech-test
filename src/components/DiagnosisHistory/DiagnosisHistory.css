@@ -1,0 +1,19 @@
+.diagnosis-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.diagnosis-history-section {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.diagnosis-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 20px;
+}
